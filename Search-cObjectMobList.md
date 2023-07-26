@@ -9,9 +9,21 @@ W rejestrze RAX mamy jego numer, wyszukujemy go w pamięci gry.
 
 Jeden z tych adresów będzie wykorzystywany podczas odczytu listy numerów identyfikacyjnych oraz wskaźników do obiektów.
 
-![obraz](https://github.com/konserwa1992/GodLeftMeUnfinished/assets/38973532/2ac9005b-cdad-40ea-9daf-781fefb90c31)
+![obraz](https://github.com/konserwa1992/GodLeftMeUnfinished/assets/38973532/4dd06113-1636-4b9c-91c3-5f32c8c9671f)
 
+Zaznaczona instrukcja to iteracja w tablicy numerów id npc/mob/graczy.
+[trose.exe+1118E80]+i*2+2
 
+Przejdźmy do wywołania funkcji która używa tego id.
+
+![obraz](https://github.com/konserwa1992/GodLeftMeUnfinished/assets/38973532/ada21723-195e-492e-8527-3f9600f3b9ce)
+
+Dochodzimy do kolejnej tablicy tym razem obiektów w grze.
+
+movsxd  rcx,edx
+mov rbx,[rax+rcx*8+00022078]
+
+[trose.exe+111BD18]+ID*8+22078
 
 
 
