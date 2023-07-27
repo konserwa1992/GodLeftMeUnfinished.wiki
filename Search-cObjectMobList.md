@@ -19,7 +19,7 @@ Let's proceed to the function call that uses this ID.
 
 We are now reaching the next array, this time containing pointers to objects (NPCs). This place will be suitable for our case(Monsters) as well, even though it wasn't originally intended for monsters.
 
-movsxd  rcx,edx
+movsxd  rcx,edx <bR>
 mov rbx,[rax+rcx*8+00022078]
 
 [trose.exe+111BD18]+ID*8+22078
