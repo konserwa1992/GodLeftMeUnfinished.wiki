@@ -17,7 +17,7 @@ Let's proceed to the function call that uses this ID.
 ![obraz](https://github.com/konserwa1992/GodLeftMeUnfinished/assets/38973532/fc8a46ca-65c6-4fd1-8a8a-7a4db4c8ba43)
 ![obraz](https://github.com/konserwa1992/GodLeftMeUnfinished/assets/38973532/ada21723-195e-492e-8527-3f9600f3b9ce)
 
-We are now reaching the next array, this time containing pointers to objects (NPCs). The breakpoint will be suitable for this case as well, even though it was originally intended for monsters. Let's proceed with the analysis of the function call using this ID.
+We are now reaching the next array, this time containing pointers to objects (NPCs). This place will be suitable for our case(Monsters) as well, even though it wasn't originally intended for monsters.
 
 movsxd  rcx,edx
 mov rbx,[rax+rcx*8+00022078]
