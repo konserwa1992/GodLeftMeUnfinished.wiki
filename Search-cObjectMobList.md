@@ -15,9 +15,10 @@ Obie instrukcje są obiecujące bo obie wyglądają na takie operujące na tabli
 
 Przejdźmy do wywołania funkcji która używa tego id.
 
+![obraz](https://github.com/konserwa1992/GodLeftMeUnfinished/assets/38973532/fc8a46ca-65c6-4fd1-8a8a-7a4db4c8ba43)
 ![obraz](https://github.com/konserwa1992/GodLeftMeUnfinished/assets/38973532/ada21723-195e-492e-8527-3f9600f3b9ce)
 
-Dochodzimy do kolejnej tablicy tym razem obiektów w grze.
+Dochodzimy do kolejnej tablicy tym razem wskaźników do obiektów(NPC), breakpoint akurat w tym przypadku nie będize dotyczył potworów mimo wszystko nadaje się i do tego.
 
 movsxd  rcx,edx
 mov rbx,[rax+rcx*8+00022078]
