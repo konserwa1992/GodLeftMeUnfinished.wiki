@@ -11,8 +11,7 @@ Jeden z tych adresów będzie wykorzystywany podczas odczytu listy numerów iden
 
 ![obraz](https://github.com/konserwa1992/GodLeftMeUnfinished/assets/38973532/4dd06113-1636-4b9c-91c3-5f32c8c9671f)
 
-Zaznaczona instrukcja to iteracja w tablicy numerów id npc/mob/graczy.
-[trose.exe+1118E80]+i*2+2
+Obie instrukcje są obiecujące bo obie wyglądają na takie operujące na tablicach, jednak tylko ta zaznaczona służy do odczytu odczytu.
 
 Przejdźmy do wywołania funkcji która używa tego id.
 
